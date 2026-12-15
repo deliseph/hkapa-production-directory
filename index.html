@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HKAPA | Telephone Directory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132b51;background:#f7f9fc;font:16px/1.45 Arial,sans-serif}button,input,select,a{font:inherit;color:inherit}button,select,a{cursor:pointer}button,a,nav,.row,.brand,.search,.select,.tabs{display:flex;align-items:center;gap:9px}button,a{text-decoration:none;border:0;background:none;font-size:14px;font-weight:600;padding:0}button:hover,a:hover,.active{color:#145bc6}svg{width:18px;height:18px;flex:none}header{background:white}nav,main,.wrap{width:min(1180px,90%);margin:auto}nav{height:76px;gap:36px}.brand{font:bold 26px Georgia;letter-spacing:-.6px;margin-right:24px}.brand svg{width:36px;height:36px;color:#1956ae}nav button:not(.primary){height:100%;border-bottom:3px solid transparent;padding-top:3px;font-size:15px}nav button.active{border-color:currentColor}.primary{background:#185ac2;color:white;border-radius:9px;padding:12px 19px;justify-content:center}.primary:hover{background:#13489c;color:white}.push{margin-left:auto}
+.hero{background:#e4f0ff;position:relative;overflow:hidden}.art{position:absolute;inset:0 0 0 auto;width:min(67%,1000px);mask-image:linear-gradient(90deg,transparent,#000 46%)}.art svg{height:100%;width:100%;object-fit:cover}.wrap{position:relative;padding:44px 0 48px}h1,h2,h3,p{margin:0}h1{font:500 clamp(42px,4vw,60px)/1.12 Georgia;letter-spacing:-1.8px}.wrap p{max-width:54%;color:#3f5877;margin:10px 0 26px;font-size:17px}.search{width:min(610px,55%);background:white;border-radius:12px;padding:0 19px;box-shadow:0 4px 16px #183f7617;border:1px solid #ccdcee;gap:13px}.search svg{color:#3263a4;width:22px;height:22px}.search input{outline:none;border:0;width:100%;height:58px;min-width:0;background:none}.search:focus-within{outline:2px solid #3975cd}::placeholder{color:#697991}
+.filters{gap:13px;display:flex;flex-wrap:wrap;padding:27px 0;border-bottom:1px solid #dce3ed}.select{position:relative;background:white;border:1px solid #d6deea;border-radius:9px;font-size:14px;font-weight:500;overflow:hidden}.select svg{position:absolute;pointer-events:none;left:14px;color:#456086}.select svg:last-child{left:auto;right:11px;width:16px}select{appearance:none;border:0;background:none;width:100%;padding:12px 38px 12px 41px;outline-offset:-2px}.filters .select{width:172px}.filters .select:nth-child(2){width:203px}.filters .select.on{color:#104eaa;background:#e8f1ff;border-color:#97b9ec}.toolbar{margin:25px 0 19px}.toolbar h2{font-size:23px;letter-spacing:-.7px}.count{background:#e4ecf9;color:#315686;border-radius:20px;font-size:14px;font-weight:bold;padding:3px 10px}.tabs{gap:0;border:1px solid #d6deea;background:white;padding:3px;border-radius:9px}.tabs button,.mark,.close{padding:8px;border-radius:6px;color:#62738c}.tabs .active,.mark:hover,.close:hover{background:#e5efff;color:#155abc}.mark.active svg{fill:#195ac2;color:#195ac2}.toolbar .select{background:none;border:none}.toolbar select{padding-block:9px}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;padding-bottom:50px}article{background:white;border:1px solid #dbe3ee;border-radius:15px;padding:22px 22px 0;box-shadow:0 2px 4px #1b395505;display:flex;flex-direction:column;position:relative;cursor:pointer}article:hover{border-color:#abc7ee;box-shadow:0 5px 16px #1c458310}.person{align-items:flex-start;gap:15px;flex:1;padding-right:19px}.pic{width:70px;height:70px;background:#e0ebff;border-radius:50%;object-fit:cover;object-position:center 14%;flex:none;display:grid;place-items:center;font-size:22px;color:#235797}.mark{position:absolute;right:11px;top:12px}.mark svg{width:20px;height:20px}h3{font-size:19px;letter-spacing:-.4px;margin:3px 0 4px;overflow-wrap:anywhere}.role{color:#52637b;font-size:14px}.school{display:flex;align-items:center;gap:9px;color:#455d7d;margin:19px 0;font-size:14px}.school svg{color:#6481a6}.actions{border-top:1px solid #e6ebf2;padding:15px 0;justify-content:space-between;gap:5px}.actions a,.blue{color:#145bbe}.actions a:hover,.blue:hover{text-decoration:underline}.actions button{color:#42587a}.actions button:hover{color:#145bbe}.actions svg{width:17px}.list{grid-template-columns:1fr!important}.list article{flex-direction:row;align-items:center;gap:20px;padding:16px 60px 16px 18px}.list .person{align-items:center}.list .school{width:26%}.list .actions{border:0;gap:30px}.list .mark{top:calc(50% - 18px)}.empty{grid-column:1/-1;text-align:center;padding:50px}.empty button{margin:15px auto}dialog{border:0;border-radius:18px;color:inherit;padding:30px;width:min(485px,94%);max-height:92dvh}dialog::backdrop{background:#0e244e66}.close{position:absolute;right:12px;top:12px}dialog .person{align-items:center;margin:10px 0 24px}dialog .row{margin-top:14px;overflow-wrap:anywhere}dialog a{color:#195bbe;overflow-wrap:anywhere}dialog .primary{margin-top:20px;width:100%}form{display:grid;grid-template-columns:1fr 1fr;gap:12px}form h2,form label:nth-of-type(-n+3),form button,form p{grid-column:1/-1}form label{font-size:14px}form input{width:100%;border:1px solid #cdd9eb;border-radius:7px;padding:9px;font-size:16px;margin-top:4px}form p,small{color:#52637b;font-size:14px}footer{font-size:14px;padding-bottom:30px;color:#61728b}[hidden]{display:none!important}
+@media(max-width:1050px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}.list .actions{flex-direction:column;gap:9px}.art{right:-10%;width:80%}.search{width:58%}.filters .select:nth-child(n){flex:1;min-width:150px}}
+@media(max-width:750px){nav{height:63px;gap:16px}.brand{font-size:19px;gap:5px;margin:0}.brand svg{width:27px}.primary{padding:10px}nav button:not(.primary){font-size:14px}nav button:not(.primary) svg{display:none}nav .primary span{display:none}.wrap{padding:27px 0 23px}.art{width:500px;height:160px;right:-108px;top:auto;opacity:.62;mask-image:linear-gradient(90deg,transparent 32%,black 82%)}.wrap p{max-width:67%;font-size:14px;margin-bottom:18px}.search{width:100%;padding:0 11px;gap:6px}.search input{font-size:14px;height:49px}h1{font-size:37px}.filters{gap:8px;padding:17px 0}.filters .select:nth-child(n){min-width:0;flex:1 1 46%}.select svg{left:9px;width:16px}.select svg:last-child{right:7px}select{padding:11px 25px 11px 31px}.toolbar{margin:16px 0;gap:6px}.toolbar h2{font-size:19px}.toolbar .select svg:first-child{display:none}.toolbar select{padding-left:4px}.tabs button{padding:6px}#cards{grid-template-columns:1fr;gap:13px}.list article{display:block;padding:12px}.list .school{display:none}.list .actions{flex-direction:row;padding:8px 0 0;margin-top:9px}.list .mark{top:9px}.list .pic{width:46px;height:46px}.list .person{padding-right:30px}.list h3{font-size:17px}dialog{padding:22px}}
+.filters .select:nth-child(3){width:212px}.filters .select:nth-child(2){width:181px}.filters .select:nth-child(1){width:167px}.filters .select:nth-child(4),.filters .select:nth-child(5){width:152px}
+#workspace{width:min(1050px,92%);margin:38px auto 130px}#workspace h1{font-size:38px;overflow-wrap:anywhere}#workspace h2{font-size:21px}#workspace p{color:#506682;margin:9px 0 21px}#workspace .actions{gap:15px;flex-wrap:wrap;justify-content:flex-start;border:0}.panel,.member{padding:20px;border:1px solid #d6e0ed;background:white;display:flex;align-items:center;gap:15px}.panel{width:100%;text-align:left;border-radius:13px;margin-bottom:12px;font-size:17px}.panel span{overflow-wrap:anywhere}.panel small{display:block;font-weight:400;margin-top:4px}.panel svg{color:#1b5bb6;width:24px;height:24px}.member{flex-wrap:wrap;margin-top:-1px;break-inside:avoid}.member .pic{width:45px;height:45px;font-size:16px}.member .person{align-items:center;min-width:220px;padding:0}.member h3{font-size:16px;margin:0}.member .role{font-size:14px}.member .details{width:29%;overflow-wrap:anywhere;font-size:14px}.member .details>*{margin:3px 0}.member .details a{color:#185ac2}.member .assignment{width:21%;overflow-wrap:anywhere}.member button{padding:8px}#workspace input{border:1px solid #bfd0e7;border-radius:8px;padding:11px;width:100%;min-width:0}#workspace label{display:block;margin:17px 0;font-weight:bold}#workspace label input{margin-top:5px;font-weight:400}.pick{position:absolute;top:17px;right:17px;border:2px solid #a3b6ce;border-radius:6px;width:23px;height:23px;justify-content:center;color:white}.picked .pick{background:#165dc3;border-color:#165dc3;color:white}article.picked{background:#eff6ff;border-color:#226ccd}aside{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#122f59;color:white;width:min(630px,95%);padding:13px 18px;border-radius:16px;display:flex;align-items:center;gap:17px;z-index:4;box-shadow:0 5px 24px #14355a38}aside button:hover{color:#cae2ff}aside .primary{background:#fff;color:#194e99}aside .primary:hover{background:#d6e7ff;color:#173967}button:disabled{cursor:default;opacity:.55}.selecting main{padding-bottom:105px}.selecting #newList{visibility:hidden}.tools{display:flex;flex-wrap:wrap;gap:18px;margin:17px 0}.tools button{color:#1257b8}#workspace .empty{background:white;border:1px solid #d6e0ed;border-radius:15px;margin-top:25px}.empty>svg{width:44px;height:44px;color:#2365be;margin-bottom:12px}#workspace .printurl{display:none}#workspace .heading{flex-wrap:wrap;justify-content:space-between}.sharebox{display:flex;gap:9px;margin:12px 0}#workspace .sharebox input{flex:1}#workspace .sharebox button{white-space:nowrap}
+@media(max-width:1000px){nav{gap:20px}.brand{margin-right:auto}.filters .select:nth-child(n){width:auto;flex:1 1 160px}}
+@media(max-width:800px){nav{flex-wrap:wrap;gap:0;height:auto;justify-content:space-between;padding:10px 0 0}.brand{width:75%;height:42px}nav .primary{order:0}nav button:not(.primary){order:1;height:44px;font-size:14px}nav .primary span{display:none}.toolbar{flex-wrap:wrap}.toolbar #newList{font-size:14px}.toolbar #newList svg{display:none}.toolbar .select{max-width:122px}.toolbar .select select{font-size:14px}.toolbar h2{font-size:17px}.member{gap:8px;padding:13px}.member .person{flex-basis:100%}.member .details,.member .assignment{width:78%;flex-grow:1}.filters .select:nth-child(n){flex:1 1 43%}.filters .select:nth-child(5){max-width:49%}aside{gap:9px;font-size:14px;padding:10px}.tabs{margin-left:auto}.toolbar #sort{margin-left:auto}#workspace h1{font-size:30px}#workspace .empty{padding:24px 12px}#workspace .sharebox{flex-wrap:wrap}}
+@media print{header,.hero,main,aside,dialog,#workspace button,.tools,.sharebox,#workspace .actions,.member img,.member .pic{display:none!important}#workspace{margin:0;width:100%}.member{display:flex;padding:9px;gap:10px}.member .person{flex:1;min-width:0}.member .assignment{width:18%;flex-grow:0}.member .details{width:38%;flex-grow:0}#workspace .printurl{display:block;font-size:11px}body{background:white}}
+.savebar{position:sticky;bottom:0;background:#f7f9fc}.member .person .role{overflow-wrap:anywhere}.person h3{line-height:1.25}.pick:focus-visible{outline:3px solid #185ac2}.selecting #newList{display:none}#sort{margin-left:auto}#newList{margin-left:10px}.toolbar #sort select{max-width:170px}@media(max-width:530px){.toolbar #sort select{width:101px}.toolbar .tabs{margin-left:0}.toolbar{gap:5px;justify-content:space-between}.toolbar #newList{margin-left:3px}.toolbar .count{padding:3px 6px}.toolbar .tabs svg{width:15px}.toolbar h2{font-size:16px}.toolbar #sort{margin-left:0}.toolbar .tabs button{padding:5px}}
+/*SHEET_CSS*/</style>
+<header><nav><div class="brand"><i data-i="Landmark"></i>HKAPA</div><button class="active" id="directory"><i data-i="Users"></i>Directory</button><button id="saved"><i data-i="Bookmark"></i>Saved</button><button id="productions"><i data-i="ClipboardList"></i>Production lists</button><button class="primary push" aria-label="Add contact" id="add" hidden><i data-i="Plus"></i><span>Add contact</span></button></nav></header>
+<section class="hero"><div class="art">ARTWORK</div><div class="wrap"><h1>Telephone Directory</h1><p>香港演藝學院電話簿 · Fictional demo data</p><label class="search"><i data-i="Search"></i><input type="search" aria-label="Search directory" placeholder="Search names, titles, departments, emails or extensions"></label></div></section>
+<main><section id="browse" hidden></section><button hidden class="blue" id="backGroups">Browse directory</button><div class="filters"></div><div class="row toolbar"><h2>All contacts</h2><span class="count" aria-live="polite">…</span><button class="blue push" id="newList"><i data-i="CirclePlus"></i>New list</button><div id="sort"></div><div class="tabs"><button class="active" aria-label="Grid view"><i data-i="LayoutGrid"></i></button><button aria-label="List view"><i data-i="List"></i></button></div></div><section id="cards">Loading contacts…</section><footer>Independent demo with fictional directory entries. Use sample data only.</footer></main>
+<section id="workspace" hidden></section><aside hidden></aside><dialog></dialog>
+<script>
+const icons=ICONS,photos=PHOTOS
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+icons[k]+'</svg>',esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+all('[data-i]').forEach(i=>i.outerHTML=icon(i.dataset.i))
+let lists=[],drafts=[],draft=null,view=null,shared=null,selecting=false,reviewing=false;const q=$('.search input'),dlg=$('dialog'),cards=$('#cards'),keys=['category','group','department','major','year'],titles=['Contact type','Position','Department','Major','Study year'],symbols=['Users','BriefcaseBusiness','Building2','GraduationCap','CalendarDays']
+let tableView=true;let data=[],admin=false,only=false,marks=new Set(JSON.parse(localStorage.getItem('hkapaSaved')||'[]'))
+function select(label,sym,options,first=true){return '<label class="select">'+icon(sym)+'<select aria-label="'+label+'">'+(first?'<option value="">'+label+'</option>':'')+options.map(v=>'<option>'+esc(v)+'</option>').join('')+'</select>'+icon('ChevronDown')+'</label>'}
+$('#sort').innerHTML=select('Sort by','ArrowDownAZ',['Directory order','Name A–Z','Name Z–A','Department'],false)
+function filters(){
+$('.filters').innerHTML=keys.map((k,i)=>select(titles[i],symbols[i],[...new Set(data.map(p=>p[k]).filter(Boolean))].sort().concat(!data.some(p=>p[k])?['No entries yet']:[]))).join('')+'<button class="blue" hidden>Clear all</button>'
+all('.filters option').forEach(o=>{if(o.value==='No entries yet')o.disabled=true})
+$('.filters button').onclick=clearAll
+}
+function clearAll(){q.value='';all('.filters select').forEach(s=>s.selectedIndex=0);render()}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(first|second|third|fourth|fifth|sixth)\b/g,x=>'123456'['first second third fourth fifth sixth'.split(' ').indexOf(x)]).replace(/(\d)(st|nd|rd|th)\b/g,'$1').replace(/[-/]+/g,' ')
+function person(p){return '<div class="row person">'+(photos[p.photo]||p.portrait?'<img loading="lazy" class="pic" alt="" src="'+(photos[p.photo]||'https://www.hkapa.edu'+esc(p.portrait))+'">':'<span class="pic">'+esc(p.name.split(/\s+/).slice(0,2).map(w=>w[0]).join(''))+'</span>')+'<div><h3>'+esc(p.name)+'</h3><p class="role">'+esc(p.position.replace('Dean of the '+p.department,'Dean'))+'</p></div></div>'}
+function label(p){return p.route||'Contact'}
+function contact(p){if(p.kind==='fax')return '<button>Fax '+esc(p.phone)+'</button>';if(!p.email&&!p.contact&&!p.phone)return '<button>Ext. '+esc(p.ext)+'</button>';return p.email?'<a href="mailto:'+esc(p.email)+'">'+icon('Mail')+'Email</a>':p.contact?'<a target="_blank" rel="noopener" href="https://www.hkapa.edu'+esc(p.contact)+'">'+icon('Mail') +esc(label(p))+'</a>':'<a href="'+('tel:'+esc(p.phone))+'">'+icon('Phone')+'Call'+'</a>'}
+function render(){
+let values=all('.filters select').map(s=>{s.parentNode.classList.toggle('on',!!s.value);return s.value}),words=norm(q.value.trim()).split(/\s+/)
+$('.filters button').hidden=!q.value&&!values.some(Boolean)
+let list=data.filter(p=>{let hay=norm([p.name,p.title,p.position,p.group,p.department,p.major,p.year,p.email,p.phone,p.office,p.original,p.zhName,p.zhRole,p.ext,p.designation,p.unit,deptZH[p.department],deptZH[p.unit],p.category,p.route,p.note].join(' '));return (!scope||scope.match(p))&&(!only||marks.has(p.id))&&words.every(w=>hay.includes(w))&&keys.every((k,i)=>!values[i]||values[i]===p[k])})
+let sort=$('#sort select').selectedIndex
+list.sort((a,b)=>!sort?(browseMode===1?alpha(a,b):byPage(a,b)):(sort===3&&a.department.localeCompare(b.department))||alpha(a,b)*(sort===2?-1:1))
+$('.count').textContent=list.length
+const isHome=!scope&&!only&&!selecting&&$('.filters button').hidden
+directoryLayout(isHome)
+if(isHome){bar();return}
+$('.toolbar h2').textContent=scope?scope.label:only?'Saved':$('.filters button').hidden?'All contacts':'Results'
+all('.tabs button').forEach((b,i)=>b.classList.toggle('active',i===Number(tableView)))
+if(tableView&&!selecting&&list.length){cards.innerHTML=phoneTable(list);bar();return}
+cards.innerHTML=list.map(p=>'<article class="'+(picked(p.id)?'picked':'')+'" data-id="'+esc(p.id)+'">'+(selecting?'<button class="pick" aria-pressed="'+picked(p.id)+'" aria-label="Select '+esc(p.name)+'">'+(picked(p.id)?icon('Check'):'')+'</button>':'<button aria-label="'+(marks.has(p.id)?'Unsave ':'Save ')+esc(p.name)+'" class="mark '+(marks.has(p.id)?'active':'')+'">'+icon('Bookmark')+'</button>')+person(p)+'<div class="school">'+icon('Building2')+esc(p.department)+'</div><div class="row actions">'+contact(p)+'<button>View profile</button></div></article>').join('')||'<div class="empty">'+(only&&!marks.size?'Use the bookmark on a contact to save it here.':'No matching contacts.')+'<button class="blue">Show all people</button></div>'
+bar();if(!list.length)$('.empty button').onclick=()=>switchView(false)
+}
+function switchView(v){scope=null;directoryPage();only=v;$('#saved').classList.toggle('active',v);$('#directory').classList.toggle('active',!v);clearAll()}
+$('#backGroups').onclick=()=>{scope=null;clearAll()};$('#saved').onclick=()=>switchView(true);$('#directory').onclick=()=>switchView(false)
+q.oninput=()=>{render()};$('main').onchange=render
+all('.tabs button').forEach((b,i)=>b.onclick=()=>{tableView=!!i;cards.classList.toggle('list',!!i);render()})
+cards.onclick=e=>{
+let a=e.target.closest('article');if(!a||e.target.closest('a'))return
+let p=data.find(p=>p.id===a.dataset.id)
+if(selecting&&!e.target.closest('.actions')){toggle(p.id);return}if(e.target.closest('.mark')){marks.has(p.id)?marks.delete(p.id):marks.add(p.id);localStorage.setItem('hkapaSaved',JSON.stringify([...marks]));render();return}
+profile(p)}
+function profile(p){show(person(p)+'<button id="keep" class="blue">'+icon('Bookmark')+(marks.has(p.id)?'Remove from saved':'Save contact')+'</button><p>'+esc([p.zhName,p.zhRole,p.designation].filter(Boolean).join(' · '))+'</p><small>'+esc([p.unit,'',p.ext?'Ext. '+p.ext:''].filter(Boolean).join(' · '))+'</small>'+(p.note?'<p>'+esc(p.note)+'</p>':'')+['department','major','year','office','email','phone'].map((k,i)=>p[k]?'<div class="row">'+icon(['Building2','GraduationCap','CalendarDays','MapPin','Mail','Phone'][i])+(i>=4&&p.kind!=='fax'?'<a href="'+(i===4?'mailto:':'tel:')+esc(p[k])+'">'+esc(p[k])+'</a>':esc(p[k]))+'</div>':'').join('')+(p.source?'<div class="row"><a target="_blank" rel="noopener" href="https://www.hkapa.edu'+esc(p.source)+'">Official HKAPA source</a></div>':'')+(p.website&&/^https?:/.test(p.website)?'<div class="row"><a rel="noopener" target="_blank" href="'+esc(p.website)+'">Professional website</a></div>':'')+(p.contact?'<a class="primary" target="_blank" rel="noopener" href="https://www.hkapa.edu'+esc(p.contact)+'">'+icon('Mail')+'Open '+esc(label(p).toLowerCase())+'</a>':'')+(admin?'<div class="row"><button id="edit">'+icon('Pencil')+'Edit contact</button><button class="push" id="remove">'+icon('Trash2')+'Delete</button></div>':''))
+$('#keep').onclick=()=>{marks.has(p.id)?marks.delete(p.id):marks.add(p.id);localStorage.setItem('hkapaSaved',JSON.stringify([...marks]));dlg.close();render()}
+if(admin){$('#edit').onclick=()=>edit(p);$('#remove').onclick=()=>{show('<h2>Delete contact?</h2><p>This will permanently remove '+esc(p.name)+' from the directory.</p><button class="primary" id="confirm">Delete contact</button>');$('#confirm').onclick=()=>sync({action:'delete',person:p})}}
+}
+function show(content){dlg.innerHTML='<button aria-label="Close" class="close">'+icon('X')+'</button>'+content;$('.close').onclick=()=>dlg.close();if(!dlg.open)dlg.showModal()}
+$('#add').onclick=()=>edit({})
+function edit(p,fromRow){
+show('<form id="contactForm"><h2>'+(fromRow?'Add to directory':(p.id?'Edit':'Add')+' contact')+'</h2>'+(fromRow?'<p>Check this person’s directory position and department. Saving adds a contact visible to everyone with directory access, even if you close the list without saving it.</p><div id="possibleMatches"></div>':'')+['name','position','department','major','year','email','phone','office','zhName','zhRole','designation','ext','unit'].map((k,i)=>'<label>'+['Full name','Position','Department','Major','Study year','Email','Phone','Office','Chinese name','Chinese title','Designation','Extension','Unit'][i]+(i<3?' *':'')+'<input maxlength="150" name="'+k+'" value="'+esc(p[k])+'" '+(i<3?'required':'')+(i===5?' type="email"':'')+(i===4?' placeholder="e.g. 2nd Year"':'')+'></label>').join('')+'<p>'+(p.contact?'The original HKAPA links will remain.':'Include an email, extension or phone number.')+' Only add information you have permission to share.</p><button class="primary">'+(fromRow?'Save to directory':'Save contact')+'</button></form>')
+const contactForm=$('#contactForm')
+if(fromRow){
+ contactForm.oninput=()=>fromRow.check(Object.fromEntries(new FormData(contactForm)))
+ contactForm.oninput()
+}
+contactForm.onsubmit=e=>{e.preventDefault();let v=Object.fromEntries([...new FormData(e.target)].map(([k,x])=>[k,x.trim()]));if(!v.email&&!v.phone&&!v.ext&&!p.contact)return alert('Enter an email, extension or phone number.');const contact={...p,...v,id:p.id||crypto.randomUUID(),category:p.category||(/student/i.test(v.position)?'Student':'Staff'),group:p.position===v.position?p.group:v.position}
+if(fromRow)return fromRow.save(contact)
+sync({action:'save',person:contact})}
+}
+async function sync(body,afterSave){
+let button=$('dialog .primary');if(button)button.disabled=true
+try{let r=await fetch('/api'+location.search,body?{method:'POST',headers:{'x-directory':'edit','Content-Type':'application/json'},body:JSON.stringify(body)}:{});if(r.status===409&&body?.action==='addFromList')return alert('This contact is already in the directory. Check the existing contact before adding a new one.')
+if(r.status===409)return alert("This list has changed or was deleted. Copy any unsaved edits before reloading the page.");if(!r.ok)throw Error();let result=await r.json();data=result.people;admin=result.admin;lists=result.lists;drafts=result.drafts;shared=result.shared;$('#add').hidden=!admin;dlg.close();filters();if(afterSave)return afterSave();if(!body&&new URLSearchParams(location.search).has('list')){if(shared)detail(shared,true);else{switchView(false);show('<h2>List unavailable</h2><p>The owner may have stopped sharing this production.</p>')}}else if(body?.list){draft=null;selecting=false;reviewing=false;if(body.action==='deleteList')indexPage();else detail(lists.find(l=>l.id===body.list.id))}else if(reviewing&&draft){review()}else if(view&&body){detail(view.readonly?shared:lists.find(l=>l.id===view.id),view.readonly)}else switchView(false);if(body?.action==='save')all('article').find(a=>a.dataset.id===body.person.id)?.scrollIntoView({block:'center'})}
+catch{if(body)alert('Unable to save. Check your details and try again.');else{cards.innerHTML='<button class="blue">Could not load contacts. Try again</button>';cards.firstChild.onclick=()=>sync()}}finally{if(button)button.disabled=false}}
+const space=$('#workspace'),aside=$('aside'),peopleBy=id=>data.find(p=>p.id===id)
+const picked=id=>selecting&&draft.members.some(m=>m.id===id)
+function page(open){
+ space.hidden=!open;$('.hero').hidden=open;$('main').hidden=open;aside.hidden=true
+ $('#productions').classList.toggle('active',open)
+ $('#add').hidden=open||!admin;if(open){$('#directory').classList.remove('active');$('#saved').classList.remove('active')}
+ document.body.classList.toggle('selecting',selecting&&!open)
+ if(!open)space.innerHTML=''
+ window.scrollTo(0,0)
+}
+function directoryPage(){if(reviewing){selecting=true;reviewing=false}view=null;page(false)}
+function bar(){
+ aside.hidden=!selecting||!space.hidden
+ if(aside.hidden)return
+ aside.innerHTML='<strong>'+draft.members.filter(m=>m.id||m.name||m.zhName).length+' selected</strong><button class="push" id="cancel">Cancel</button><button class="primary" id="review" '+(!draft.members.length?'disabled':'')+'>Review list</button>'
+ $('#cancel').onclick=cancel;$('#review').onclick=review
+}
+function cancel(){const prev=lists.find(l=>l.id===draft.id);draft=null;selecting=reviewing=false;if(prev)detail(prev);else if(drafts.length)indexPage();else switchView(false)}
+function toggle(id){
+ if(picked(id)){if(draft.dance)draft.members.filter(m=>m.id===id).forEach(m=>m.id='');else draft.members=draft.members.filter(m=>m.id!==id)}
+ else addSelected(id)
+ const a=cards.querySelector('[data-id="'+id+'"]'),b=a.querySelector('.pick')
+ a.classList.toggle('picked',picked(id));b.setAttribute('aria-pressed',picked(id));b.innerHTML=picked(id)?icon('Check'):'';bar()
+}
+function start(list){
+ scope=null;
+ draft=list?JSON.parse(JSON.stringify(list)):{id:crypto.randomUUID(),name:'',members:[]}
+ if(list?.stamp)draft.share=lists.find(l=>l.id===list.id)?.share
+ else if(list){
+  for(const m of draft.members){delete m.snapshot;delete m.link;delete m.changes}
+  delete draft.diff
+ }
+ selecting=true;reviewing=false;view=null;page(false);if(list){review();return}
+ render()
+}
+function indexPage(){
+ if(draft){review();return}
+ selecting=reviewing=false;view=null;page(true)
+ space.innerHTML='<div class="row heading"><h1>Production lists</h1><button id="blankExcel">Excel template</button><button id="importFile">Import Excel / PDF</button><button id="danceNew" class="blue">Use Dance 1 template</button><button id="create" class="primary">'+icon('Plus')+'New list</button></div><p>Select people from the directory and assign their roles for each production.</p>'+draftPanels()+(lists.length?lists.map(l=>'<button class="panel" data-list="'+l.id+'">'+icon('ClipboardList')+'<span>'+esc(l.name)+'<small>'+l.members.filter(m=>m.id||m.name||m.zhName).length+' contacts · Version '+l.revision+' · '+(l.share?'Link enabled':'Private')+'</small></span><span class="push blue">Open</span></button>').join(''):drafts.length?'':'<div class="empty">'+icon('ClipboardList')+'<h2>Create your first production list</h2><p>Choose a cast, crew and staff for your production. Only you can see the list until you share it.</p><button class="blue" id="choose">Create list</button></div>')
+ all('[data-resume]').forEach(b=>b.onclick=()=>start(drafts.find(d=>d.id===b.dataset.resume)))
+ all('[data-discard]').forEach(b=>b.onclick=()=>discardDraft(drafts.find(d=>d.id===b.dataset.discard)))
+ $('#blankExcel').onclick=()=>downloadTemplate({})
+ $('#importFile').onclick=importDialog
+ $('#create').onclick=()=>{scope=null;clearAll();only=false;start();review()}
+$('#danceNew').onclick=()=>{start();applyDance();review()}
+ if($('#choose'))$('#choose').onclick=$('#create').onclick
+ all('[data-list]').forEach(b=>b.onclick=()=>detail(lists.find(l=>l.id===b.dataset.list)))
+}
+/*LIST_TOOLS*/
+function detail(l,readonly=false,latest=null){
+ if(!l){indexPage();return}
+ view={...l,readonly};selecting=reviewing=false;page(true)
+ const link=location.origin+'/?list='+l.share
+ space.innerHTML='<div class="row heading"><h1>'+esc(l.name)+'</h1>'+(readonly?'':'<button class="primary" id="modify">'+icon('Pencil')+'Edit list</button>')+'</div><p>'+l.members.filter(m=>m.id||m.name||m.zhName).length+' contacts · '+(readonly?'Read-only production list':l.share?'Anyone with directory access and the link can view this list.':'Private production list')+'</p><div class="tools"><button class="primary" id="excel">'+icon('Download')+'Export Excel</button><button id="csv">'+icon('Download')+'Export CSV</button><button id="print">'+icon('Printer')+'Print / PDF</button>'+(readonly?'':'<button id="share">'+icon('Link2')+(l.share?'Stop sharing':'Create read-only link')+'</button><button id="deleteList">'+icon('Trash2')+'Delete list</button>')+'</div>'+(!readonly&&l.share?'<div class="sharebox"><input aria-label="Read-only link" readonly value="'+esc(link)+'"><button class="blue" id="copy">Copy link</button></div>':'')+versionBar(l,readonly,latest)+'<div id="versionSheet">'+table(l)+'</div>'
+ const display={...l}
+ bindChangeStyle(display)
+ if($('#history'))$('#history').onclick=()=>historyPicker(latest||l,l.revision)
+ if($('#latest'))$('#latest').onclick=()=>detail(latest)
+ $('#excel').onclick=()=>exportExcel(display);$('#csv').onclick=()=>downloadList(l);$('#print').onclick=()=>window.print()
+ if(readonly)return
+ const pending=drafts.find(d=>d.id===l.id)
+ if(pending)$('#modify').textContent='Resume draft'
+ $('#modify').onclick=()=>start(pending||l)
+ $('#share').onclick=()=>sync({action:l.share?'unshare':'share',list:l})
+ if(l.share)$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(link);$('#copy').textContent='Copied'}catch{$('.sharebox input').select()}}
+ $('#deleteList').onclick=()=>{show('<h2>Delete this list?</h2><p>All versions and any saved draft will be deleted. Contacts will remain in the directory. Any shared link will stop working.</p><button class="primary" id="confirm">Delete list</button>');$('#confirm').onclick=()=>sync({action:'deleteList',list:l})}
+}
+$('#productions').onclick=indexPage;$('#newList').onclick=()=>start()
+
+sync()
+</script></html>

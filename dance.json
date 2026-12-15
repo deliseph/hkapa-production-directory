@@ -1,0 +1,499 @@
+[
+ {
+  "SCHOOL OF DANCE": [
+   [
+    "Dean of the School of Dance",
+    "舞蹈學院院長",
+    1
+   ],
+   [
+    "Head of Ballet",
+    "芭蕾舞系主任",
+    1
+   ],
+   [
+    "Head of Chinese Dance",
+    "中國舞系主任",
+    1
+   ],
+   [
+    "Head of Contemporary Dance",
+    "現代舞系主任",
+    1
+   ],
+   [
+    "Secretary (Dance)",
+    "秘書(舞蹈學院)",
+    1
+   ],
+   [
+    "AEO (Dance)",
+    "助理行政主任(舞蹈學院)",
+    1
+   ]
+  ],
+  "SCHOOL OF THEATRE & ENTERTAINMENT ARTS": [
+   [
+    "Dean of the School of Theatre and Entertainment Arts",
+    "舞台及製作藝術學院院長",
+    1
+   ],
+   [
+    "Head of Media Design & Technology",
+    "科藝製作系主任",
+    1
+   ],
+   [
+    "Head of Theatre Design",
+    "舞台設計系主任",
+    1
+   ],
+   [
+    "Head of Technical Production and Management",
+    "製作管理系主任",
+    1
+   ]
+  ],
+  "Production Office": [
+   [
+    "Production Management Faculty Adviser",
+    "製作管理顧問",
+    1
+   ],
+   [
+    "Academy Production Manager",
+    "學院製作經理",
+    1
+   ],
+   [
+    "Academy Assistant Production Manager",
+    "學院助理製作經理",
+    1
+   ],
+   [
+    "Production Manager",
+    "製作經理",
+    1
+   ],
+   [
+    "Executive Assistant (Production)",
+    "行政助理(製作)",
+    1
+   ]
+  ],
+  "Ballet": [
+   [
+    "Choreographer",
+    "編舞",
+    1
+   ],
+   [
+    "Rehearsal Director",
+    "排練導演",
+    1
+   ],
+   [
+    "Set & Costume Design",
+    "佈景及服裝設計師",
+    1
+   ],
+   [
+    "Assistant Set & Costume Designer (Ballet)",
+    "助理佈景及服裝設計師 (芭蕾舞)",
+    1
+   ],
+   [
+    "Lighting Design",
+    "燈光設計師",
+    1
+   ],
+   [
+    "Associate Lighting Designer",
+    "聯合燈光設計師",
+    1
+   ],
+   [
+    "Sound Design",
+    "音響設計師",
+    1
+   ],
+   [
+    "Video Design",
+    "錄像設計師",
+    1
+   ],
+   [
+    "Deputy Stage Manager",
+    "執行舞台監督",
+    1
+   ]
+  ],
+  "Chinese Dance": [
+   [
+    "Choreographer",
+    "編舞",
+    2
+   ],
+   [
+    "Set & Costume Design",
+    "佈景及服裝設計",
+    1
+   ],
+   [
+    "Assistant Set & Costume Designer (Chinese Dance)",
+    "助理佈景及服裝設計師 (中國舞)",
+    1
+   ],
+   [
+    "Lighting Design",
+    "燈光設計師",
+    1
+   ],
+   [
+    "Sound Design",
+    "音響設計師",
+    1
+   ],
+   [
+    "Video Design",
+    "錄像設計師",
+    1
+   ],
+   [
+    "Deputy Stage Manager",
+    "執行舞台監督",
+    1
+   ]
+  ],
+  "Contemporary Dance": [
+   [
+    "Choreographer",
+    "編舞",
+    1
+   ],
+   [
+    "Rehearsal Director",
+    "排練導演",
+    1
+   ],
+   [
+    "Set & Costume Design",
+    "佈景及服裝設計",
+    1
+   ],
+   [
+    "Lighting Design",
+    "燈光設計師",
+    1
+   ],
+   [
+    "Sound Design",
+    "音響設計師",
+    1
+   ],
+   [
+    "Deputy Stage Manager",
+    "執行舞台監督",
+    1
+   ]
+  ]
+ },
+ {
+  "Design Team": [
+   [
+    "Design Faculty Adviser",
+    "設計顧問",
+    1
+   ],
+   [
+    "Set & Costume Design",
+    "佈景及服裝設計師",
+    2
+   ],
+   [
+    "Assistant Set & Costume Designer (Chinese Dance & Ballet Dance)",
+    "助理佈景及服裝設計師 (中國舞及芭蕾舞)",
+    1
+   ]
+  ],
+  "Scenic Construction Team": [
+   [
+    "Scenic Construction Adviser",
+    "佈景製作顧問",
+    1
+   ],
+   [
+    "Master Carpenter",
+    "總製景技師",
+    1
+   ],
+   [
+    "Carpenter I",
+    "一級製景技師",
+    1
+   ],
+   [
+    "Carpenter II",
+    "二級製景技師",
+    1
+   ],
+   [
+    "Draftsman",
+    "技術繪圖師",
+    1
+   ]
+  ],
+  "Props Team": [
+   [
+    "Props Faculty Supervisor",
+    "道具製作顧問",
+    2
+   ],
+   [
+    "Head Props Maker",
+    "道具製作主管",
+    1
+   ],
+   [
+    "Assistant Head Props Maker",
+    "道具製作主管助理",
+    1
+   ],
+   [
+    "Props Maker",
+    "道具製作員",
+    1
+   ],
+   [
+    "Assistant Props Maker",
+    "道具製作助理",
+    2
+   ]
+  ],
+  "Scenic Team": [
+   [
+    "Scenic Faculty Adviser",
+    "繪景顧問",
+    1
+   ],
+   [
+    "Head Scenic Artist",
+    "繪景主管",
+    1
+   ],
+   [
+    "Scenic Artist",
+    "繪景師",
+    2
+   ],
+   [
+    "Assistant Scenic Artist",
+    "助理繪景師",
+    2
+   ],
+   [
+    "Scenic Painter",
+    "繪景員",
+    3
+   ]
+  ],
+  "Costume Team": [
+   [
+    "Costume Faculty Adviser",
+    "服裝顧問",
+    1
+   ],
+   [
+    "Costume Shop Manager",
+    "服裝間經理",
+    1
+   ],
+   [
+    "Costume Shop Supervisor",
+    "服裝間督導",
+    1
+   ],
+   [
+    "Hair and Make-up Faculty Adviser",
+    "髮型及化妝顧問",
+    1
+   ],
+   [
+    "Costume Collection Coordinator",
+    "服裝統籌",
+    1
+   ],
+   [
+    "Costume Supervisor",
+    "服裝主管",
+    1
+   ],
+   [
+    "Dressing Supervisor",
+    "執行服裝主管",
+    1
+   ],
+   [
+    "Senior Dresser",
+    "高級服裝助理",
+    2
+   ],
+   [
+    "Dresser",
+    "服裝助理",
+    3
+   ]
+  ]
+ },
+ {
+  "Lighting Team": [
+   [
+    "Lighting Faculty Adviser",
+    "燈光顧問",
+    1
+   ],
+   [
+    "Lighting Design",
+    "燈光設計師",
+    2
+   ],
+   [
+    "Production Electrician",
+    "製作電機師",
+    1
+   ],
+   [
+    "Light Programmer",
+    "燈光控制及編程師",
+    1
+   ],
+   [
+    "Electrician",
+    "電機師",
+    2
+   ],
+   [
+    "Lighting Crew",
+    "燈光助理",
+    3
+   ]
+  ],
+  "Sound Team": [
+   [
+    "Sound Faculty Adviser",
+    "音響顧問",
+    2
+   ],
+   [
+    "Sound Design",
+    "音響設計師",
+    1
+   ],
+   [
+    "Production Engineer",
+    "音響製作工程師",
+    1
+   ],
+   [
+    "Sound Operator",
+    "音響控制師",
+    1
+   ],
+   [
+    "Sound Technician",
+    "音響技師",
+    1
+   ],
+   [
+    "Sound Crew",
+    "音響助理",
+    4
+   ]
+  ],
+  "Video Team": [
+   [
+    "Video Faculty Adviser",
+    "影像顧問",
+    1
+   ],
+   [
+    "Video Design",
+    "影像設計師",
+    1
+   ],
+   [
+    "Video Production Engineer",
+    "影像製作工程師",
+    1
+   ],
+   [
+    "Video Operator",
+    "影像控制員",
+    1
+   ],
+   [
+    "Video Crew",
+    "影像助理",
+    1
+   ]
+  ],
+  "Technical Direction Team": [
+   [
+    "Technical Direction Faculty Adviser",
+    "技術指導顧問",
+    2
+   ],
+   [
+    "Stage Technician",
+    "舞台技師",
+    1
+   ],
+   [
+    "Stage Crew",
+    "技術助理",
+    6
+   ]
+  ]
+ },
+ {
+  "Stage Management Team": [
+   [
+    "Stage Management Faculty Adviser",
+    "舞台管理顧問",
+    1
+   ],
+   [
+    "Stage Manager",
+    "舞台監督",
+    1
+   ],
+   [
+    "Deputy Stage Manager",
+    "執行舞台監督",
+    3
+   ],
+   [
+    "Assistant Stage Manager",
+    "助理舞台監督",
+    1
+   ],
+   [
+    "Stage Management Crew",
+    "舞台助理",
+    10
+   ],
+   [
+    "Production Assistant",
+    "製作助理",
+    1
+   ]
+  ],
+  "Fast Track Vocational": [
+   [
+    "Fast Track Programme Coordinator",
+    "精研課程統籌",
+    1
+   ]
+  ]
+ }
+]

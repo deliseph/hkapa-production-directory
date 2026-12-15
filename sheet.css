@@ -1,0 +1,94 @@
+#workspace fieldset,#workspace .metadata,.editor,.paper{background:#fff;border:1px solid #ccd9eb;border-radius:12px;padding:18px;margin:16px 0}
+#workspace legend,#workspace summary{font-weight:bold}#workspace summary{cursor:pointer}
+.choices,.gridinput{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 16px;width:100%}
+#workspace .choices label,#workspace .highlight{display:flex;align-items:center;gap:8px;margin:0;font-size:15px;font-weight:400}
+#workspace input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#1758bd;cursor:pointer}
+#workspace .gridinput label{margin:0;font-size:14px}#workspace .gridinput input{font-size:15px}
+#workspace .metadata .gridinput{margin-top:16px}.choices{margin-bottom:13px}.editor .person{flex:1;min-width:210px}#workspace .editor .person h3{font-size:18px}
+.paper{overflow:auto;color:#18171e}.roster{border-collapse:collapse;table-layout:fixed;width:100%;font:14px/1.4 Arial,sans-serif}
+.roster td,.roster th{padding:6px 5px;overflow-wrap:anywhere;text-align:left}
+.roster .t7 th,.roster .t8 td,.roster .t9 td,.roster .t10 td{border:1px solid #252230}
+.roster thead td{text-align:center;padding:2px}.roster .t3 td{color:#a823cc;font:bold italic 26px Georgia}.roster .t5 td{font-size:19px;font-weight:bold;text-decoration:underline;padding:3px 0 10px}
+.roster .t6 td,.roster .t11 td{text-align:left;color:#be1021;padding:10px 0}.roster .t8 td{font-weight:bold;background:#eee4f3}.roster .t7 th{background:#cfc5ec}.roster .t10 td{color:#0048d4}.roster a{display:inline;font:inherit;text-decoration:underline}.tools #excel{color:white}.tools{align-items:center}
+@media print{#workspace:has(.paper)>:not(.paper):not(#versionSheet){display:none!important}.paper{overflow:visible;margin:0;padding:0;border:none}.paper .roster{min-width:0!important;font-size:8pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}.roster td,.roster th{padding:2pt}.roster .t3 td{font-size:16pt}.roster .t5 td{font-size:12pt}.roster tr{break-inside:avoid}.roster .t8{break-after:avoid}.roster thead{display:table-header-group}@page{size:A4 portrait;margin:10mm}}
+.rolepicker,.gridinput label{min-width:0}.pickwrap{position:relative;display:block;margin-top:5px}.pickwrap select{width:100%;font-weight:400;padding:11px 34px 11px 11px;font-size:15px;line-height:1.45;border:1px solid #bfd0e7;border-radius:8px;text-overflow:ellipsis;color:#132b51;background:white;appearance:none}.pickwrap svg{position:absolute;right:10px;top:50%;transform:translateY(-50%);pointer-events:none;color:#37577e}.pickwrap select:hover{border-color:#4876bb}.pickwrap select:focus-visible{outline:2px solid #195ac2}.rolepicker>input{margin-top:7px}
+#workspace .editor .gridinput{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:780px){#workspace .editor .gridinput{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){#workspace .editor .gridinput{grid-template-columns:1fr}}
+#workspace:has(.sheetcard){width:min(1480px,96%);margin-top:24px}
+#settings{margin:14px 0}#settings>summary{color:#1556ad;font-size:15px;width:fit-content}
+.sheetcard{background:white;border:1px solid #c9cddd;box-shadow:0 4px 14px #18375d09;border-radius:12px;overflow:hidden;color:#26243a}
+.sheettitle{text-align:center;padding:16px 10px;font-size:14px}
+#workspace .sheettitle input{display:block;text-align:center;max-width:650px;border:1px dashed transparent;border-radius:4px;padding:3px;margin:2px auto;font-size:15px;color:#172746}
+#workspace .sheettitle input:hover,#workspace .sheettitle input:placeholder-shown{border-color:#d0d6e4;background:#f9faff}
+#workspace .sheettitle [data-meta=performance],#workspace .sheettitle [data-meta=performance]::placeholder{font:italic bold 24px Georgia;color:#9b2bb2}
+.sheettitle>div{font-weight:700;font-size:18px;margin-top:6px}
+#workspace .sheettitle [data-meta=version]{display:inline-block;width:95px;font-weight:600}
+.sheet-scroll{overflow:auto;max-height:61vh;min-height:166px}
+.worksheet{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;font-size:14px}
+.worksheet th,.worksheet td{border-right:1px solid #a6a7bd;border-bottom:1px solid #a6a7bd;padding:0;text-align:left}
+.worksheet thead th{position:sticky;top:0;background:#d5caef;z-index:3;padding:10px 7px;border-top:1px solid #aaa0c4}
+.worksheet th:first-child,.worksheet th:last-child{text-align:center}
+.worksheet tbody th{background:#f4f4fa;color:#606582;font-weight:500}
+.worksheet td:focus-within{box-shadow:inset 0 0 0 2px #185ac2;background:#edf4ff}
+.worksheet .band td{background:#eee6f6}
+.worksheet .band .row{position:sticky;left:0;width:min(93vw,620px);gap:5px}
+.worksheet .band .rolepicker{width:min(62vw,375px);flex:none}
+#workspace .worksheet .rolepicker label{font-size:0;margin:0}
+.worksheet .pickwrap{margin:0}
+.worksheet .pickwrap svg{right:6px;width:14px}
+#workspace .worksheet input:not([type=checkbox]),.worksheet .pickwrap select,.worksheet .namepick,.worksheet .linked{font:400 14px/1.4 Arial,sans-serif;border:none;background:transparent;padding:10px 7px;color:inherit;min-width:0;width:100%;margin:0;display:block;overflow-wrap:anywhere;border-radius:0}
+#workspace .worksheet input[hidden]{display:none}
+.worksheet .pickwrap select{padding-right:24px}
+.worksheet .band .pickwrap select{font-weight:bold}
+.worksheet .namepick{display:flex;justify-content:space-between;text-align:left;color:#144e9a;gap:2px}
+.worksheet .namepick svg{width:14px}
+.worksheet .changed,.worksheet .changed .namepick,.worksheet .changed input::placeholder{color:#064bd1}
+.rowactions,.sheetfoot{display:flex;align-items:center;justify-content:space-evenly}
+.rowactions button{padding:4px;color:#586481}.rowactions button:hover{color:#155cc1;background:#e8efff}
+.rowactions svg{width:16px}.sheetfoot{justify-content:space-between;padding:14px;flex-wrap:wrap}
+#workspace .savebar{z-index:5}.sheet-scroll tr:hover td:not(:focus-within){background-color:#f7f9ff}
+#lookup{margin:16px 0;border:1px solid #b9c9e3;border-radius:8px;padding:12px;width:100%}
+#matches{height:min(50vh,460px);overflow:auto}#matches button{display:block;text-align:left;width:100%;padding:10px 6px;border-bottom:1px solid #e3e8ef;font-size:16px}#matches button:hover{background:#eef4ff}#matches small{display:block;font-weight:400}
+@media(max-width:650px){#workspace .sheettitle [data-meta=version]{width:80px}.sheettitle>div{font-size:15px}.worksheet .band .rolepicker{width:55vw}#workspace .savebar{font-size:14px;gap:9px}}
+.grouping{gap:18px;flex-wrap:wrap;margin-top:15px}.grouping .select{max-width:min(100%,360px)}.grouping strong{font-size:14px;color:#6e4098}.grouping select{min-width:0}.dancepaper .t5 td{text-decoration:underline}.dancepaper td[rowspan]{vertical-align:middle}
+@media print{.dancepaper .roster td,.dancepaper .roster th{font-size:7.5pt;line-height:1.15;padding:1.8pt 2pt;height:13pt}.dancepaper .roster .t3 td{font-size:15pt}.dancepaper .roster .t5 td{font-size:11pt}.dancepaper .roster .splitpage{break-before:page}.dancepaper .roster .t6 td,.dancepaper .roster .t11 td{font-size:7pt}}
+.pageno{text-align:right;font-size:12px;margin-top:10px}
+@media print{.dancepaper+.dancepaper{break-before:page}.dancepaper .roster .splitpage{break-before:auto}.dancepaper .roster td,.dancepaper .roster th{padding:1pt 1.8pt;font-size:7pt;line-height:1.12}.dancepaper .roster .t3 td{font-size:14pt}.dancepaper .roster .t5 td{font-size:10pt}.pageno{font-size:7pt}}
+.rownum{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:3px 6px;font-variant-numeric:tabular-nums}
+.rownum button{font-size:14px;gap:1px;padding:5px 3px;border-radius:5px}.rownum button:hover{background:#e2eaff}.rownum svg{width:14px}
+#bulkRows{grid-template-columns:1fr;gap:16px}#bulkRows .roleSummary{background:#f1edfb;color:#382c5f;padding:14px;border-radius:9px;overflow-wrap:anywhere}#bulkRows small{display:block;margin-top:4px}#bulkRows .primary{margin-top:0}#bulkRows input{font-size:18px}
+.inkbar,.inkmode,.wordChoices{display:flex;align-items:center;gap:9px}.inkbar,.wordChoices{flex-wrap:wrap}.inkbar{padding:10px 14px;background:#f6f8fc;border-block:1px solid #d9dfed}.inkbar button,.wordChoices button{padding:8px;border-radius:6px;gap:5px}.inkbar button:hover,.inkbar [aria-pressed=true],.wordChoices [aria-pressed=true]{background:#dce9ff;color:#174a9a;box-shadow:inset 0 0 0 1px #769bd9}.inkmode{gap:3px}.inkmode b{font:bold 17px Georgia}.inkbar select{padding-block:8px}#workspace .inkbar input[type=color]{width:30px;height:30px;padding:1px;cursor:pointer;border-radius:5px}.wordChoices{gap:4px;margin:20px 0}.wordChoices button{border:1px solid #cad5eb;font-size:17px}.worksheet.painting td[data-col]{cursor:crosshair}.worksheet.painting td[data-col]>*{pointer-events:none}.worksheet.painting td[data-col]:hover{outline:2px solid #1559b8;outline-offset:-2px}.worksheet .tinted .namepick,.worksheet .tinted input::placeholder,.worksheet .tinted .linked{color:inherit;opacity:1}.wordPreview{display:block;font-size:14px;padding:4px 6px;overflow-wrap:anywhere;border-top:1px dotted #aebbd0}.paper .roster td,.paper .roster span{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.versions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:14px 16px;border:1px solid #d7e3f6;background:#f5f8ff;border-radius:12px;margin:16px 0;font-size:14px;color:#374b67}
+.versions>div{margin-right:auto}.versions strong{color:#122957}.versions small{display:block;font-size:13px;margin-top:5px}
+.versions label{background:#ffef9c;color:#123cb0;border-radius:6px;padding:7px;cursor:pointer}.versions input{vertical-align:middle}
+@media print{.versions{display:none!important}#versionSheet{display:block!important}.roster td{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.draftLine{display:flex;align-items:center;gap:10px}.draftLine .panel{flex:1;min-width:0;overflow-wrap:anywhere}
+#workspace .savebar{flex-wrap:wrap}#draftStatus{flex-basis:100%;text-align:right;color:#52657e;font-size:13px}
+.versions .changeControls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-right:0}
+.versions .changeControls label{display:flex;align-items:center;gap:6px;background:none;color:inherit;padding:0}
+.changeControls select,.changeControls input[type=color]{font:inherit;color:inherit;width:auto;height:36px;cursor:pointer;border:1px solid #bfcee3;border-radius:7px;background:white;padding:0 8px}
+.changeControls input[type=color]{width:38px;padding:2px}
+.changeControls input[type=checkbox]{width:16px;height:16px;margin:0;accent-color:#174bb5}
+.changeControls :disabled{opacity:.6;cursor:default}
+.roster td[style] a{color:inherit}
+dialog:has(#fileChoice){width:min(860px,94vw)}#importBody{margin-top:16px}#importBody label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0}
+#importBody select{max-width:65%;padding:6px;font:inherit;color:inherit;background:white;border:1px solid #ccd6e4;border-radius:6px}
+.mapgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:0 24px}.importScroll{max-height:33vh;overflow:auto}.importScroll table{border-collapse:collapse;white-space:nowrap;font-size:13px}.importScroll td,.importScroll th{padding:7px;border:1px solid #dee5ef}.importScroll th{background:#eaf0fc;position:sticky;top:0}
+.importName{display:flex;align-items:center}.importName button{padding:5px}
+#templateTools{margin:12px 0;padding:14px 16px;background:white;border:1px solid #dce3ee;border-radius:10px}#templateTools summary{cursor:pointer;font-weight:600}
+.fontControls{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0}.fontControls select{font:inherit;color:inherit;background:white;border:1px solid #d3dce9;border-radius:7px;padding:6px}.fontControls [aria-pressed=true]{background:#214ea4;color:white}
+#typeSample{overflow-wrap:anywhere;background:#f3f6fa;border-radius:8px;padding:14px;margin-bottom:12px}
+.customColumns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.customColumns button{overflow-wrap:anywhere;white-space:normal;text-align:left;max-width:100%}
+#columnName{display:block;width:100%;margin-top:6px;font:inherit;padding:10px 12px;border:1px solid #b7c9e1;border-radius:8px}
+#removeColumn{color:#a51b37}.worksheet th,.roster th{overflow-wrap:anywhere}
+#workspace .worksheet .savePerson{font-size:12px;color:#154faa;background:#eef4ff;padding:4px 7px;margin:0 5px 5px;border-radius:5px}
+#possibleMatches:not(:empty){background:#f2f6fe;padding:12px;border-radius:10px;max-height:220px;overflow:auto}
+#possibleMatches button{display:flex;width:100%;justify-content:space-between;text-align:left;white-space:normal;overflow-wrap:anywhere;gap:12px;margin-top:6px}
+#possibleMatches small{display:block;font-weight:400}
+.worksheet .rolepicker{display:flex;align-items:center;gap:0}
+.worksheet .rolepicker .pickwrap{position:relative;flex:0 0 29px;min-height:36px;align-self:stretch;border-left:1px solid #dce4f0}
+.worksheet .rolepicker .pickwrap select{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;opacity:0;padding:0}
+.worksheet .rolepicker .pickwrap:is(:hover,:focus-within){background:#dfebff;outline:1px solid #80a5d9}
+.worksheet .rolepicker .pickwrap svg{right:7px}
+#workspace .worksheet .band .rolepicker input{font-weight:700}
+#workspace .worksheet .rolepicker input:focus,#workspace .worksheet .importName input:focus{outline:2px solid #477fcc;outline-offset:-2px;background:#fff}
+#workspace .worksheet .importName.namepick{padding:0;align-items:center}

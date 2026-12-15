@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
+    "jsdom": "^31.3.0",
+    "lucide": "^1.92.0"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "npm run build && node local.mjs",
+    "test": "npm run build && node --test test.mjs"
+  },
+  "name": "hkapa-production-directory",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  }
+}
